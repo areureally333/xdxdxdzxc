@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Строй-Мастер — строительство частных домов</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header-inner">
+      <a class="brand" href="#top">
+        <img class="brand-logo" src="logo.png" alt="Логотип Строй-Мастер">
+        <span class="brand-copy"><strong>СТРОЙ-МАСТЕР</strong><small>Строим дома с 2015 года</small></span>
+      </a>
+      <nav class="navigation">
+        <a href="#about">О нас</a>
+        <a href="#services">Услуги</a>
+        <a href="#projects">Проекты</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+      <a class="header-phone" href="tel:+73512400440">+7 (351) 240-04-40</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <h1>Строим частные<br>дома в Астрахани</h1>
+          <p>Проектируем, строим и выполняем отделку.</p>
+          <a class="button" href="#request">Узнать стоимость</a>
+        </div>
+        <img class="hero-image" src="house.jpg" alt="Современный частный дом">
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <div class="container about-inner">
+        <div class="about-copy">
+          <h2>О компании</h2>
+          <p>«Строй-Мастер» строит частные дома. Можно заказать весь цикл работ: от проекта до отделки.</p>
+        </div>
+        <div class="stats">
+          <article class="stat"><strong>10+ лет</strong><span>в строительстве</span></article>
+          <article class="stat"><strong>120</strong><span>построенных домов</span></article>
+          <article class="stat"><strong>5 лет</strong><span>гарантии на все виды работ</span></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="services section" id="services">
+      <div class="container">
+        <h2>Услуги</h2>
+        <div class="service-grid">
+          <article class="service-card">
+            <span class="service-icon"><img src="design.png" alt=""></span>
+            <h3>Проектирование</h3><p>Разработаем проект и планировку дома.</p>
+          </article>
+          <article class="service-card">
+            <span class="service-icon"><img src="construction.png" alt=""></span>
+            <h3>Строительство</h3><p>От фундамента до крыши.</p>
+          </article>
+          <article class="service-card">
+            <span class="service-icon"><img src="finish.png" alt=""></span>
+            <h3>Отделка</h3><p>Выполним отделочные работы.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="projects section" id="projects">
+      <div class="container">
+        <h2>Наши проекты</h2>
+        <div class="project-grid">
+          <article class="project-card"><img src="house1.jpg" alt="Дом у озера"><h3>Дом у озера</h3></article>
+          <article class="project-card"><img src="house2.jpg" alt="Коттедж в стиле хай-тек"><h3>Коттедж в стиле хай-тек</h3></article>
+          <article class="project-card"><img src="house3.jpg" alt="Классический особняк"><h3>Классический особняк</h3></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="request section" id="request">
+      <div class="container">
+        <form class="request-form">
+          <h2>Оставить заявку</h2>
+          <p class="form-intro">Укажите номер телефона, чтобы мы могли с вами связаться.</p>
+          <div class="form-row">
+            <label>Имя<input type="text" placeholder="Ваше имя"></label>
+            <label>Телефон<input type="tel" placeholder="+7 (___) ___-__-__"></label>
+          </div>
+          <label>Сообщение<textarea rows="3" placeholder="Что вы хотите построить?"></textarea></label>
+          <button class="button" type="button">Отправить заявку</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" id="contacts">
+    <div class="container">
+      <div class="footer-top"><div><strong>Строй-Мастер</strong><p>г. Астрахань, ул. Строительная, д. 15</p></div><a href="tel:+73512400440">+7 (351) 240-04-40</a></div>
+      <div class="copyright">© 2026 Строй-Мастер. Все права защищены</div>
+    </div>
+  </footer>
+</body>
+</html>
